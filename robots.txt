@@ -1,5 +1,5 @@
-# robots.txt for AQUAMANAGE – Water Resources and Management
-# https://sayandas4606-crypto.github.io/aquamanage-water-resources/
+# robots.txt for AQUAMANAGE – Smart Water Resources & Conservation
+# https://sayandas4606-crypto.github.io/smart-water-tracker/
 
 User-agent: *
 Allow: /
@@ -8,4 +8,4 @@ Disallow: */api/*
 Disallow: *.sql
 
 # Sitemap location
-Sitemap: https://sayandas4606-crypto.github.io/aquamanage-water-resources/sitemap.xml
+Sitemap: https://sayandas4606-crypto.github.io/smart-water-tracker/sitemap.xml

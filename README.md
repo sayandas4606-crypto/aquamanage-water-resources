@@ -4,7 +4,7 @@
 **Location:** Kolkata, West Bengal, India  
 **Theme:** Ocean Blue, Electric Cyan, Clean White, Dark Navy  
 **Academic Focus:** United Nations Sustainable Development Goal 6 (SDG 6: Clean Water and Sanitation)  
-**Live Production URL:** [https://sayandas4606-crypto.github.io/aquamanage-water-resources/](https://sayandas4606-crypto.github.io/aquamanage-water-resources/)  
+**Live Production URL:** [https://sayandas4606-crypto.github.io/smart-water-tracker/](https://sayandas4606-crypto.github.io/smart-water-tracker/)  
 
 ---
 
@@ -91,7 +91,7 @@
 
 ## 🌐 6. Public Deployment & Architecture
 
-- **Static Frontend CDN:** Hosted live at `https://sayandas4606-crypto.github.io/aquamanage-water-resources/`.
+- **Static Frontend CDN:** Hosted live at `https://sayandas4606-crypto.github.io/smart-water-tracker/`.
 - **Backend Architecture Note:** GitHub Pages serves static frontend assets (HTML, CSS, JS, SVG, images). For full-stack live cloud MySQL connectivity, the `api/` folder and `database.sql` can be hosted on a cloud PHP/MySQL platform (e.g., InfinityFree, ByetHost, Render, or Railway) by pointing `js/api-client.js` to the live backend API URL.
 
 ---
