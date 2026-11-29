@@ -78,9 +78,9 @@
          TOP NOTIFICATION / ACADEMIC BANNER
          ====================================================================== -->
     <div class="academic-topbar">
-        <i class="fas fa-tint"></i> Smart Water Management &bull; Track, Save &amp; Conserve &bull; 
-        <span class="open-pledge-trigger" style="text-decoration: underline; cursor: pointer; margin-left: 0.35rem;">
-            Take the Conservation Pledge <i class="fas fa-arrow-right" style="font-size: 0.75rem;"></i>
+        <span class="topbar-text"><i class="fas fa-tint"></i> Smart Water Management &bull; Track, Save &amp; Conserve &bull;</span>
+        <span class="open-pledge-trigger topbar-pledge-link" style="text-decoration: underline; cursor: pointer; margin-left: 0.35rem; color: #a5f3fc; font-weight: 700;">
+            Join the Water Conservation Pledge &rarr;
         </span>
     </div>
 
@@ -1854,22 +1854,22 @@
                 <i class="fas fa-hand-holding-water" style="font-size: 2.8rem; color: var(--aqua-primary); margin-bottom: 0.8rem;"></i>
                 <h3 style="color: var(--text-primary); margin-bottom: 0.4rem;">Take the Conservation Pledge</h3>
                 <p style="color: var(--text-secondary); font-size: 0.88rem;">
-                    Join over <span id="livePledgeCount" style="color: var(--aqua-primary); font-weight: 700;">150+</span> students and faculty committed to saving water.
+                    Join others committed to saving water.
                 </p>
             </div>
 
             <form id="pledgeForm">
                 <div class="mb-3">
                     <label for="pledgeFullName" class="form-label" style="font-size: 0.88rem; color: var(--text-secondary);">Your Full Name *</label>
-                    <input type="text" class="form-control" id="pledgeFullName" required placeholder="e.g. Sayan Das">
+                    <input type="text" class="form-control" id="pledgeFullName" name="pledge_name" required placeholder="e.g. Sayan Das">
                 </div>
                 <div class="mb-3">
                     <label for="pledgeInstitution" class="form-label" style="font-size: 0.88rem; color: var(--text-secondary);">Institution / College</label>
-                    <input type="text" class="form-control" id="pledgeInstitution" value="Techno India University">
+                    <input type="text" class="form-control" id="pledgeInstitution" name="pledge_institution" value="Techno India University">
                 </div>
                 <div class="mb-3">
                     <label for="pledgeTargetLiters" class="form-label" style="font-size: 0.88rem; color: var(--text-secondary);">Target Daily Water Savings</label>
-                    <select class="form-select" id="pledgeTargetLiters">
+                    <select class="form-select" id="pledgeTargetLiters" name="pledge_liters">
                         <option value="25">Save 25 Liters / Day</option>
                         <option value="50" selected>Save 50 Liters / Day</option>
                         <option value="100">Save 100 Liters / Day</option>
@@ -1877,11 +1877,14 @@
                 </div>
                 <div class="mb-3">
                     <label for="pledgeAction" class="form-label" style="font-size: 0.88rem; color: var(--text-secondary);">Key Conservation Action</label>
-                    <input type="text" class="form-control" id="pledgeAction" placeholder="e.g. Turn off tap while brushing &amp; fix leaks">
+                    <input type="text" class="form-control" id="pledgeAction" name="pledge_action" placeholder="e.g. Turn off tap while brushing &amp; fix leaks">
                 </div>
                 <button type="submit" class="btn btn-primary w-100">
                     <i class="fas fa-check"></i> Sign &amp; Submit Pledge
                 </button>
+                <p class="pledge-device-caption" style="font-size: 0.82rem; color: var(--text-secondary); opacity: 0.85; text-align: center; margin-top: 0.85rem; margin-bottom: 0;">
+                    <i class="fas fa-shield-alt" style="color: var(--aqua-primary); margin-right: 0.35rem;"></i>Your pledge will be saved on this device.
+                </p>
             </form>
         </div>
     </div>

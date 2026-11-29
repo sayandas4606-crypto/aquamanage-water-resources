@@ -412,15 +412,20 @@
                 const submitBtn = form.querySelector('button[type="submit"]');
                 const originalText = submitBtn.innerHTML;
 
+                const nameVal = (form.elements['pledge_name'] ? form.elements['pledge_name'].value : (document.getElementById('pledgeFullName') ? document.getElementById('pledgeFullName').value : '')).trim();
+                const instVal = (form.elements['pledge_institution'] ? form.elements['pledge_institution'].value : (document.getElementById('pledgeInstitution') ? document.getElementById('pledgeInstitution').value : '')).trim();
+                const litersVal = parseInt(form.elements['pledge_liters'] ? form.elements['pledge_liters'].value : (document.getElementById('pledgeTargetLiters') ? document.getElementById('pledgeTargetLiters').value : 50)) || 50;
+                const actionVal = (form.elements['pledge_action'] ? form.elements['pledge_action'].value : (document.getElementById('pledgeAction') ? document.getElementById('pledgeAction').value : '')).trim();
+
                 const payload = {
-                    full_name: form.elements['pledge_name'].value,
-                    institution: form.elements['pledge_institution'].value || 'College Campus',
-                    target_liters_to_save: parseInt(form.elements['pledge_liters'].value) || 50,
-                    pledge_action: form.elements['pledge_action'].value
+                    full_name: nameVal || 'Anonymous Supporter',
+                    institution: instVal || 'Techno India University',
+                    target_liters_to_save: litersVal,
+                    pledge_action: actionVal || 'Conserve Water Daily'
                 };
 
                 submitBtn.disabled = true;
-                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Committing Pledge...';
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Saving Pledge...';
 
                 try {
                     const res = await ApiClient.submitPledge(payload);
@@ -428,7 +433,7 @@
                         if (pledgeCountBadge && res.data.total_pledges) {
                             pledgeCountBadge.textContent = res.data.total_pledges.toLocaleString();
                         }
-                        alert(`💧 Congratulations ${payload.full_name}! Your water conservation pledge to save ${payload.target_liters_to_save} Liters daily has been registered.`);
+                        alert(`💧 Congratulations ${payload.full_name}!\n\nYour water conservation pledge to save ${payload.target_liters_to_save} Liters daily has been registered.\n\nYour pledge will be saved on this device.`);
                         if (pledgeModal) pledgeModal.classList.remove('active');
                         form.reset();
                     }
